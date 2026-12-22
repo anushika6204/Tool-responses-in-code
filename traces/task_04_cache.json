@@ -1,0 +1,20 @@
+[
+  {
+    "event": "tool_call",
+    "tool": "lookup",
+    "attempt": 1,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_success",
+    "tool": "lookup",
+    "attempts": 1,
+    "tokens": 17,
+    "truncated": false
+  },
+  {
+    "event": "cache_hit",
+    "tool": "lookup",
+    "cache_key": "7108c9c7f0ea9674e89ab20f6e42634fdc7a9015e1dbeea7e0969f84a3150a63"
+  }
+]
