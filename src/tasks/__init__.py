@@ -1,1 +1,0 @@
-"""Runnable assessment task demonstrations."""
