@@ -1,0 +1,102 @@
+[
+  {
+    "event": "tool_call",
+    "tool": "transient",
+    "attempt": 1,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_error",
+    "tool": "transient",
+    "attempt": 1,
+    "code": "connectionerror",
+    "kind": "retryable",
+    "message": "temporary network issue"
+  },
+  {
+    "event": "retry_scheduled",
+    "tool": "transient",
+    "attempt": 1,
+    "delay_seconds": 0.01
+  },
+  {
+    "event": "tool_call",
+    "tool": "transient",
+    "attempt": 2,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_error",
+    "tool": "transient",
+    "attempt": 2,
+    "code": "connectionerror",
+    "kind": "retryable",
+    "message": "temporary network issue"
+  },
+  {
+    "event": "retry_scheduled",
+    "tool": "transient",
+    "attempt": 2,
+    "delay_seconds": 0.02
+  },
+  {
+    "event": "tool_call",
+    "tool": "transient",
+    "attempt": 3,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_success",
+    "tool": "transient",
+    "attempts": 3,
+    "tokens": 9,
+    "truncated": false
+  },
+  {
+    "event": "tool_call",
+    "tool": "invalid_input",
+    "attempt": 1,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_error",
+    "tool": "invalid_input",
+    "attempt": 1,
+    "code": "valueerror",
+    "kind": "user_fixable",
+    "message": "correct the input"
+  },
+  {
+    "event": "tool_call",
+    "tool": "fatal",
+    "attempt": 1,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_error",
+    "tool": "fatal",
+    "attempt": 1,
+    "code": "runtimeerror",
+    "kind": "fatal",
+    "message": "non-retryable failure"
+  },
+  {
+    "event": "tool_call",
+    "tool": "slow",
+    "attempt": 1,
+    "timeout_seconds": 0.005
+  },
+  {
+    "event": "tool_error",
+    "tool": "slow",
+    "attempt": 1,
+    "code": "timeouterror",
+    "kind": "retryable",
+    "message": "tool call exceeded 0.005s timeout"
+  },
+  {
+    "event": "timeout_fired",
+    "tool": "slow",
+    "attempt": 1
+  }
+]
