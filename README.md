@@ -1,4 +1,4 @@
-# Tool Response Assessment
+# Tool Response
 
 A complete, offline Python implementation of the five practical tool-response
 tasks. Each task has its own runnable module under `src/tasks/`; shared,
