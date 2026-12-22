@@ -1,0 +1,29 @@
+[
+  {
+    "event": "tool_call",
+    "tool": "greet",
+    "attempt": 1,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_success",
+    "tool": "greet",
+    "attempts": 1,
+    "tokens": 11,
+    "truncated": false
+  },
+  {
+    "event": "tool_call",
+    "tool": "missing",
+    "attempt": 1,
+    "timeout_seconds": 2.0
+  },
+  {
+    "event": "tool_error",
+    "tool": "missing",
+    "attempt": 1,
+    "code": "keyerror",
+    "kind": "user_fixable",
+    "message": "'not found'"
+  }
+]

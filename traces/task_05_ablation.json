@@ -1,0 +1,263 @@
+[
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 1"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 1",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 1",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 1",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 2"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 2",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 2",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 2",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 3"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 3",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 3",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 3",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 4"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 4",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 4",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 4",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 5"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 5",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 5",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 5",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 6"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 6",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 6",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 6",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 7"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 7",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 7",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 7",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 8"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 8",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 8",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 8",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 9"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 9",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 9",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 9",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "model_call",
+    "model": "deterministic-json-validator",
+    "goal": "Find the answer for case 10"
+  },
+  {
+    "event": "output_quarantined",
+    "goal": "Find the answer for case 10",
+    "reason": "invalid_json:Unterminated string starting at"
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 10",
+    "mode": "raw",
+    "tokens": 72,
+    "validated": false
+  },
+  {
+    "event": "tool_observation",
+    "goal": "Find the answer for case 10",
+    "mode": "shaped",
+    "tokens": 30,
+    "validated": true
+  },
+  {
+    "event": "ablation_result",
+    "goals": 10,
+    "budget_tokens": 72,
+    "raw": {
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_observation_tokens": 72.0
+    },
+    "shaped": {
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_observation_tokens": 30.0
+    },
+    "quarantined_invalid_outputs": 10
+  },
+  {
+    "event": "step_limit_reached",
+    "limit": 2,
+    "message": "step limit reached (2)"
+  }
+]
